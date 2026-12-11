@@ -23,7 +23,7 @@ Full memos: [BONK](demo/memos/bonk.md) · [JUP](demo/memos/jup.md) · [RAY](demo
 ## Quick start
 
 ```bash
-git clone <this repo>
+git clone https://github.com/cnboy999/longtail-due-diligence-agent
 cd longtail-dd
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
