@@ -1,0 +1,132 @@
+{
+  "generated_at": "2026-12-08 11:39 UTC",
+  "token": {
+    "name": "Raydium",
+    "symbol": "RAY",
+    "mint": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "coingecko_url": "https://www.coingecko.com/en/coins/raydium",
+    "geckoterminal_url": "https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "rugcheck_url": "https://rugcheck.xyz/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+    "solscan_url": "https://solscan.io/token/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R"
+  },
+  "risk": {
+    "score": 30.1,
+    "label": "Moderate",
+    "flags": [
+      "top10 concentration scores 95/100"
+    ],
+    "coverage_scored": 7,
+    "coverage_total": 7,
+    "factors": [
+      {
+        "factor": "mint_authority",
+        "score": 0,
+        "weight": 0.2,
+        "evidence": "Mint authority is revoked (None onchain): no new tokens can be minted.",
+        "source": "https://solscan.io",
+        "status": "scored"
+      },
+      {
+        "factor": "freeze_authority",
+        "score": 0,
+        "weight": 0.15,
+        "evidence": "Freeze authority is revoked (None onchain): no wallet can be frozen.",
+        "source": "https://solscan.io",
+        "status": "scored"
+      },
+      {
+        "factor": "top10_concentration",
+        "score": 95,
+        "weight": 0.2,
+        "evidence": "Top-10 holders own 77.9% of supply (largest single holder 25.0%).",
+        "source": "https://rugcheck.xyz",
+        "status": "scored"
+      },
+      {
+        "factor": "liquidity",
+        "score": 5,
+        "weight": 0.15,
+        "evidence": "Total market liquidity $6,808,984 (2.06% of market cap).",
+        "source": "https://www.geckoterminal.com",
+        "status": "scored"
+      },
+      {
+        "factor": "volatility_drawdown",
+        "score": 68,
+        "weight": 0.1,
+        "evidence": "30d annualised volatility 119%; drawdown from ATH 92.8%.",
+        "source": "https://www.coingecko.com",
+        "status": "scored"
+      },
+      {
+        "factor": "pool_age",
+        "score": 5,
+        "weight": 0.1,
+        "evidence": "Oldest pool created 2022-04-28 (1685 days ago).",
+        "source": "https://www.geckoterminal.com",
+        "status": "scored"
+      },
+      {
+        "factor": "activity",
+        "score": 30,
+        "weight": 0.1,
+        "evidence": "252 unique traders in the last 24h, 1,153,586 total holders.",
+        "source": "https://www.geckoterminal.com",
+        "status": "scored"
+      }
+    ]
+  },
+  "figures": {
+    "price_usd": 1.22,
+    "change_24h": 0.68819,
+    "change_30d": -31.38814,
+    "market_cap_usd": 329778819,
+    "fdv_usd": 677966987,
+    "volume_24h_usd": 15518987,
+    "ath_usd": 16.83,
+    "drawdown_pct": 92.75103980986334,
+    "liquidity_usd": 6808983.82154231,
+    "top_pool_name": "RAY / USDC",
+    "top_pool_age": "2022-04-28 (1685 days ago)",
+    "total_holders": 1153586,
+    "top10_share": 77.87506513508826
+  },
+  "comparables": [
+    {
+      "name": "Tether",
+      "symbol": "usdt",
+      "price_usd": 0.999721,
+      "market_cap_usd": 171841271457,
+      "change_24h": 0.02275
+    },
+    {
+      "name": "USDC",
+      "symbol": "usdc",
+      "price_usd": 0.999736,
+      "market_cap_usd": 69381322031,
+      "change_24h": -0.00464
+    },
+    {
+      "name": "Solana",
+      "symbol": "sol",
+      "price_usd": 60.36,
+      "market_cap_usd": 35834060957,
+      "change_24h": -2.67672
+    },
+    {
+      "name": "USDS",
+      "symbol": "usds",
+      "price_usd": 1.0,
+      "market_cap_usd": 7234606049,
+      "change_24h": -0.00667
+    },
+    {
+      "name": "Chainlink",
+      "symbol": "link",
+      "price_usd": 7.53,
+      "market_cap_usd": 5770469034,
+      "change_24h": -1.22467
+    }
+  ],
+  "comparables_category": "Solana Ecosystem"
+}
