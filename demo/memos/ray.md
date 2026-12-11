@@ -1,6 +1,6 @@
 # Due-Diligence Memo: Raydium (RAY)
 
-**Mint:** `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R`  |  **Generated:** 2026-12-08 11:39 UTC  |  **Data as of:** 2026-12-08 11:39 UTC
+**Mint:** `4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R`  |  **Generated:** 2026-12-11 04:31 UTC  |  **Data as of:** 2026-12-11 04:31 UTC
 
 ## Verdict
 
@@ -16,27 +16,27 @@
 | mint authority | 0/100 | 20% | Mint authority is revoked (None onchain): no new tokens can be minted. | [source](https://solscan.io) |
 | freeze authority | 0/100 | 15% | Freeze authority is revoked (None onchain): no wallet can be frozen. | [source](https://solscan.io) |
 | top10 concentration | 95/100 | 20% | Top-10 holders own 77.9% of supply (largest single holder 25.0%). | [source](https://rugcheck.xyz) |
-| liquidity | 5/100 | 15% | Total market liquidity $6,808,984 (2.06% of market cap). | [source](https://www.geckoterminal.com) |
-| volatility drawdown | 68/100 | 10% | 30d annualised volatility 119%; drawdown from ATH 92.8%. | [source](https://www.coingecko.com) |
-| pool age | 5/100 | 10% | Oldest pool created 2022-04-28 (1685 days ago). | [source](https://www.geckoterminal.com) |
-| activity | 30/100 | 10% | 252 unique traders in the last 24h, 1,153,586 total holders. | [source](https://www.geckoterminal.com) |
+| liquidity | 5/100 | 15% | Total market liquidity $6,630,913 (2.11% of market cap). | [source](https://www.geckoterminal.com) |
+| volatility drawdown | 68/100 | 10% | 30d annualised volatility 116%; drawdown from ATH 93.0%. | [source](https://www.coingecko.com) |
+| pool age | 5/100 | 10% | Oldest pool created 2022-04-28 (1687 days ago). | [source](https://www.geckoterminal.com) |
+| activity | 30/100 | 10% | 260 unique traders in the last 24h, 1,151,646 total holders. | [source](https://www.geckoterminal.com) |
 
 ## Key figures
 
 | Figure | Value | Source |
 |---|---|---|
-| Price (USD) | $1.2200 | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| 24h change | +0.7% | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| 30d change | -31.4% | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| Market cap | $329.78M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| Fully diluted valuation | $677.97M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| 24h volume | $15.52M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| Price (USD) | $1.1700 | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| 24h change | -3.3% | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| 30d change | -29.1% | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| Market cap | $314.91M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| Fully diluted valuation | $647.41M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| 24h volume | $12.20M | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
 | All-time high | $16.8300 | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| Drawdown from ATH | 92.8% below ATH | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
-| Total market liquidity | $6.81M | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
+| Drawdown from ATH | 93.0% below ATH | [CoinGecko](https://www.coingecko.com/en/coins/raydium) |
+| Total market liquidity | $6.63M | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
 | Top pool | RAY / USDC | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
-| Oldest pool | 2022-04-28 (1685 days ago) | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
-| Total holders | 1,153,586 | [RugCheck](https://rugcheck.xyz/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
+| Oldest pool | 2022-04-28 (1687 days ago) | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
+| Total holders | 1,151,646 | [RugCheck](https://rugcheck.xyz/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
 | Top-10 holder share | 77.9% | [RugCheck](https://rugcheck.xyz/tokens/4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R) |
 
 ## Same-category comparables
@@ -45,11 +45,11 @@ Category: **Solana Ecosystem** (top 5 by market cap, CoinGecko)
 
 | Token | Price | Market cap | 24h |
 |---|---:|---:|---:|
-| Tether (USDT) | $0.999721 | $171.84B | +0.0% |
-| USDC (USDC) | $0.999736 | $69.38B | -0.0% |
-| Solana (SOL) | $60.3600 | $35.83B | -2.7% |
-| USDS (USDS) | $1.0000 | $7.23B | -0.0% |
-| Chainlink (LINK) | $7.5300 | $5.77B | -1.2% |
+| Tether (USDT) | $0.999374 | $171.79B | -0.0% |
+| USDC (USDC) | $0.999699 | $69.55B | -0.0% |
+| Solana (SOL) | $58.2200 | $34.59B | -4.5% |
+| USDS (USDS) | $0.999953 | $7.05B | +0.0% |
+| Wrapped Bitcoin (WBTC) | $46,941.0000 | $5.51B | -3.9% |
 
 ## Methodology
 

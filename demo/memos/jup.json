@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 11:39 UTC",
+  "generated_at": "2026-12-11 04:31 UTC",
   "token": {
     "name": "Jupiter",
     "symbol": "JUP",
@@ -10,7 +10,7 @@
     "solscan_url": "https://solscan.io/token/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN"
   },
   "risk": {
-    "score": 29.5,
+    "score": 30.8,
     "label": "Moderate",
     "flags": [],
     "coverage_scored": 7,
@@ -44,15 +44,15 @@
         "factor": "liquidity",
         "score": 20,
         "weight": 0.15,
-        "evidence": "Total market liquidity $3,171,133 (0.47% of market cap).",
+        "evidence": "Total market liquidity $3,152,217 (0.49% of market cap).",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       },
       {
         "factor": "volatility_drawdown",
-        "score": 55,
+        "score": 68,
         "weight": 0.1,
-        "evidence": "30d annualised volatility 124%; drawdown from ATH 89.9%.",
+        "evidence": "30d annualised volatility 121%; drawdown from ATH 90.4%.",
         "source": "https://www.coingecko.com",
         "status": "scored"
       },
@@ -60,7 +60,7 @@
         "factor": "pool_age",
         "score": 5,
         "weight": 0.1,
-        "evidence": "Oldest pool created 2024-02-08 (1034 days ago).",
+        "evidence": "Oldest pool created 2024-02-08 (1037 days ago).",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       },
@@ -68,62 +68,62 @@
         "factor": "activity",
         "score": 55,
         "weight": 0.1,
-        "evidence": "154 unique traders in the last 24h, 2,949,378 total holders.",
+        "evidence": "181 unique traders in the last 24h, 2,949,068 total holders.",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       }
     ]
   },
   "figures": {
-    "price_usd": 0.201621,
-    "change_24h": -5.32004,
-    "change_30d": -15.76772,
-    "market_cap_usd": 669254309,
-    "fdv_usd": 1383419086,
-    "volume_24h_usd": 37685398,
+    "price_usd": 0.192971,
+    "change_24h": -6.78021,
+    "change_30d": -25.71787,
+    "market_cap_usd": 640541928,
+    "fdv_usd": 1324067564,
+    "volume_24h_usd": 36504850,
     "ath_usd": 2.0,
-    "drawdown_pct": 89.91895,
-    "liquidity_usd": 3171133.3734443854,
+    "drawdown_pct": 90.35145,
+    "liquidity_usd": 3152216.6601073197,
     "top_pool_name": "JUP / SOL",
-    "top_pool_age": "2024-02-08 (1034 days ago)",
-    "total_holders": 2949378,
-    "top10_share": 64.69057400950506
+    "top_pool_age": "2024-02-08 (1037 days ago)",
+    "total_holders": 2949068,
+    "top10_share": 64.70560895714651
   },
   "comparables": [
     {
       "name": "Tether",
       "symbol": "usdt",
-      "price_usd": 0.999721,
-      "market_cap_usd": 171841271457,
-      "change_24h": 0.02275
+      "price_usd": 0.999374,
+      "market_cap_usd": 171785753565,
+      "change_24h": -0.03042
     },
     {
       "name": "USDC",
       "symbol": "usdc",
-      "price_usd": 0.999736,
-      "market_cap_usd": 69381322031,
-      "change_24h": -0.00464
+      "price_usd": 0.999699,
+      "market_cap_usd": 69550194355,
+      "change_24h": -0.01264
     },
     {
       "name": "Solana",
       "symbol": "sol",
-      "price_usd": 60.36,
-      "market_cap_usd": 35834060957,
-      "change_24h": -2.67672
+      "price_usd": 58.22,
+      "market_cap_usd": 34590406489,
+      "change_24h": -4.53698
     },
     {
       "name": "USDS",
       "symbol": "usds",
-      "price_usd": 1.0,
-      "market_cap_usd": 7234606049,
-      "change_24h": -0.00667
+      "price_usd": 0.999953,
+      "market_cap_usd": 7046008581,
+      "change_24h": 0.00076
     },
     {
-      "name": "Chainlink",
-      "symbol": "link",
-      "price_usd": 7.53,
-      "market_cap_usd": 5770469034,
-      "change_24h": -1.22467
+      "name": "Wrapped Bitcoin",
+      "symbol": "wbtc",
+      "price_usd": 46941,
+      "market_cap_usd": 5514729998,
+      "change_24h": -3.92937
     }
   ],
   "comparables_category": "Solana Ecosystem"

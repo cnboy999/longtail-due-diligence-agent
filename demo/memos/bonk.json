@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 11:39 UTC",
+  "generated_at": "2026-12-11 04:31 UTC",
   "token": {
     "name": "Bonk",
     "symbol": "BONK",
@@ -36,7 +36,7 @@
         "factor": "top10_concentration",
         "score": 55,
         "weight": 0.2,
-        "evidence": "Top-10 holders own 41.0% of supply (largest single holder 10.4%).",
+        "evidence": "Top-10 holders own 40.4% of supply (largest single holder 10.6%).",
         "source": "https://rugcheck.xyz",
         "status": "scored"
       },
@@ -44,7 +44,7 @@
         "factor": "liquidity",
         "score": 20,
         "weight": 0.15,
-        "evidence": "Total market liquidity $1,300,100 (0.76% of market cap).",
+        "evidence": "Total market liquidity $1,304,788 (0.79% of market cap).",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       },
@@ -52,7 +52,7 @@
         "factor": "volatility_drawdown",
         "score": 68,
         "weight": 0.1,
-        "evidence": "30d annualised volatility 106%; drawdown from ATH 96.7%.",
+        "evidence": "30d annualised volatility 104%; drawdown from ATH 96.8%.",
         "source": "https://www.coingecko.com",
         "status": "scored"
       },
@@ -60,7 +60,7 @@
         "factor": "pool_age",
         "score": 5,
         "weight": 0.1,
-        "evidence": "Oldest pool created 2023-01-05 (1433 days ago).",
+        "evidence": "Oldest pool created 2023-01-05 (1435 days ago).",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       },
@@ -68,62 +68,62 @@
         "factor": "activity",
         "score": 10,
         "weight": 0.1,
-        "evidence": "2,830 unique traders in the last 24h, 2,129,169 total holders.",
+        "evidence": "2,517 unique traders in the last 24h, 2,130,476 total holders.",
         "source": "https://www.geckoterminal.com",
         "status": "scored"
       }
     ]
   },
   "figures": {
-    "price_usd": 1.93e-06,
-    "change_24h": -1.2371,
-    "change_30d": -30.28418,
-    "market_cap_usd": 169949515,
-    "fdv_usd": 169949515,
-    "volume_24h_usd": 18193737,
+    "price_usd": 1.87e-06,
+    "change_24h": -1.76945,
+    "change_30d": -34.07066,
+    "market_cap_usd": 164483238,
+    "fdv_usd": 164483238,
+    "volume_24h_usd": 14377664,
     "ath_usd": 5.825e-05,
-    "drawdown_pct": 96.68669527896996,
-    "liquidity_usd": 1300099.6387226756,
+    "drawdown_pct": 96.78969957081544,
+    "liquidity_usd": 1304787.5460000818,
     "top_pool_name": "Bonk / SOL",
-    "top_pool_age": "2023-01-05 (1433 days ago)",
-    "total_holders": 2129169,
-    "top10_share": 41.04118246036977
+    "top_pool_age": "2023-01-05 (1435 days ago)",
+    "total_holders": 2130476,
+    "top10_share": 40.40899733717425
   },
   "comparables": [
     {
       "name": "Official Trump",
       "symbol": "trump",
-      "price_usd": 0.76958,
-      "market_cap_usd": 233868451,
-      "change_24h": 3.53391
+      "price_usd": 0.7408,
+      "market_cap_usd": 232513526,
+      "change_24h": -3.68411
     },
     {
       "name": "Pudgy Penguins",
       "symbol": "pengu",
-      "price_usd": 0.00340271,
-      "market_cap_usd": 213864095,
-      "change_24h": -3.09705
+      "price_usd": 0.0032653,
+      "market_cap_usd": 205258253,
+      "change_24h": -3.34164
     },
     {
       "name": "dogwifhat",
       "symbol": "wif",
-      "price_usd": 0.124813,
-      "market_cap_usd": 124669349,
-      "change_24h": -0.72758
+      "price_usd": 0.116057,
+      "market_cap_usd": 115932484,
+      "change_24h": -1.42904
     },
     {
       "name": "Useless Coin",
       "symbol": "useless",
-      "price_usd": 0.084504,
-      "market_cap_usd": 84460543,
-      "change_24h": 8.65681
+      "price_usd": 0.077699,
+      "market_cap_usd": 77694593,
+      "change_24h": -7.06171
     },
     {
       "name": "Dog (Bitcoin)",
       "symbol": "dog",
-      "price_usd": 0.00060764,
-      "market_cap_usd": 60729803,
-      "change_24h": -0.68548
+      "price_usd": 0.00059249,
+      "market_cap_usd": 59249384,
+      "change_24h": -5.46099
     }
   ],
   "comparables_category": "Solana Meme"

@@ -1,6 +1,6 @@
 # Due-Diligence Memo: Bonk (BONK)
 
-**Mint:** `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`  |  **Generated:** 2026-12-08 11:39 UTC  |  **Data as of:** 2026-12-08 11:39 UTC
+**Mint:** `DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263`  |  **Generated:** 2026-12-11 04:31 UTC  |  **Data as of:** 2026-12-11 04:31 UTC
 
 ## Verdict
 
@@ -12,29 +12,29 @@
 |---|---:|---:|---|---|
 | mint authority | 0/100 | 20% | Mint authority is revoked (None onchain): no new tokens can be minted. | [source](https://solscan.io) |
 | freeze authority | 0/100 | 15% | Freeze authority is revoked (None onchain): no wallet can be frozen. | [source](https://solscan.io) |
-| top10 concentration | 55/100 | 20% | Top-10 holders own 41.0% of supply (largest single holder 10.4%). | [source](https://rugcheck.xyz) |
-| liquidity | 20/100 | 15% | Total market liquidity $1,300,100 (0.76% of market cap). | [source](https://www.geckoterminal.com) |
-| volatility drawdown | 68/100 | 10% | 30d annualised volatility 106%; drawdown from ATH 96.7%. | [source](https://www.coingecko.com) |
-| pool age | 5/100 | 10% | Oldest pool created 2023-01-05 (1433 days ago). | [source](https://www.geckoterminal.com) |
-| activity | 10/100 | 10% | 2,830 unique traders in the last 24h, 2,129,169 total holders. | [source](https://www.geckoterminal.com) |
+| top10 concentration | 55/100 | 20% | Top-10 holders own 40.4% of supply (largest single holder 10.6%). | [source](https://rugcheck.xyz) |
+| liquidity | 20/100 | 15% | Total market liquidity $1,304,788 (0.79% of market cap). | [source](https://www.geckoterminal.com) |
+| volatility drawdown | 68/100 | 10% | 30d annualised volatility 104%; drawdown from ATH 96.8%. | [source](https://www.coingecko.com) |
+| pool age | 5/100 | 10% | Oldest pool created 2023-01-05 (1435 days ago). | [source](https://www.geckoterminal.com) |
+| activity | 10/100 | 10% | 2,517 unique traders in the last 24h, 2,130,476 total holders. | [source](https://www.geckoterminal.com) |
 
 ## Key figures
 
 | Figure | Value | Source |
 |---|---|---|
-| Price (USD) | $0.00000193 | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| 24h change | -1.2% | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| 30d change | -30.3% | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| Market cap | $169.95M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| Fully diluted valuation | $169.95M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| 24h volume | $18.19M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| Price (USD) | $0.00000187 | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| 24h change | -1.8% | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| 30d change | -34.1% | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| Market cap | $164.48M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| Fully diluted valuation | $164.48M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| 24h volume | $14.38M | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
 | All-time high | $0.00005825 | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
-| Drawdown from ATH | 96.7% below ATH | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
+| Drawdown from ATH | 96.8% below ATH | [CoinGecko](https://www.coingecko.com/en/coins/bonk) |
 | Total market liquidity | $1.30M | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
 | Top pool | Bonk / SOL | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
-| Oldest pool | 2023-01-05 (1433 days ago) | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
-| Total holders | 2,129,169 | [RugCheck](https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
-| Top-10 holder share | 41.0% | [RugCheck](https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
+| Oldest pool | 2023-01-05 (1435 days ago) | [GeckoTerminal](https://www.geckoterminal.com/solana/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
+| Total holders | 2,130,476 | [RugCheck](https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
+| Top-10 holder share | 40.4% | [RugCheck](https://rugcheck.xyz/tokens/DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263) |
 
 ## Same-category comparables
 
@@ -42,11 +42,11 @@ Category: **Solana Meme** (top 5 by market cap, CoinGecko)
 
 | Token | Price | Market cap | 24h |
 |---|---:|---:|---:|
-| Official Trump (TRUMP) | $0.76958 | $233.87M | +3.5% |
-| Pudgy Penguins (PENGU) | $0.00340271 | $213.86M | -3.1% |
-| dogwifhat (WIF) | $0.124813 | $124.67M | -0.7% |
-| Useless Coin (USELESS) | $0.084504 | $84.46M | +8.7% |
-| Dog (Bitcoin) (DOG) | $0.00060764 | $60.73M | -0.7% |
+| Official Trump (TRUMP) | $0.7408 | $232.51M | -3.7% |
+| Pudgy Penguins (PENGU) | $0.0032653 | $205.26M | -3.3% |
+| dogwifhat (WIF) | $0.116057 | $115.93M | -1.4% |
+| Useless Coin (USELESS) | $0.077699 | $77.69M | -7.1% |
+| Dog (Bitcoin) (DOG) | $0.00059249 | $59.25M | -5.5% |
 
 ## Methodology
 
