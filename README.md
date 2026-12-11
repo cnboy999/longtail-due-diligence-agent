@@ -10,12 +10,12 @@ the underlying data. No generic summary, no invented numbers.
 
 ![Risk chart](docs/screenshot-risk-chart.png)
 
-## Demo results (8 Dec 2026, live data)
+## Demo results (11 Dec 2026, live data)
 
 | Token | Risk score | Label | Sharpest finding |
 |---|---:|---|---|
-| BONK | 22.3/100 | Moderate | Top-10 holders own 41.0% of supply |
-| JUP | 29.5/100 | Moderate | Top-10 holders own 64.7% of supply |
+| BONK | 22.3/100 | Moderate | Top-10 holders own 40.4% of supply |
+| JUP | 30.8/100 | Moderate | Top-10 holders own 64.7% of supply |
 | RAY | 30.1/100 | Moderate | ⚠️ Top-10 holders own 77.9% (factor 95/100) |
 
 Full memos: [BONK](demo/memos/bonk.md) · [JUP](demo/memos/jup.md) · [RAY](demo/memos/ray.md)
@@ -23,7 +23,7 @@ Full memos: [BONK](demo/memos/bonk.md) · [JUP](demo/memos/jup.md) · [RAY](demo
 ## Quick start
 
 ```bash
-git clone https://github.com/cnboy999/longtail-due-diligence-agent
+git clone <this repo>
 cd longtail-dd
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
